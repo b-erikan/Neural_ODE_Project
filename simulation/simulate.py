@@ -9,7 +9,7 @@ from simulation.mujoco_simulator import MujocoSimulator
 
 def main():
 
-    MAX_PENDULUM_INITIAL_VELOCITY = 0.0  #Do you wanna see a helicopter? 
+    MAX_PENDULUM_INITIAL_VELOCITY = 10000.0  #Do you wanna see a helicopter? 
     MAX_CART_INITIAL_VELOCITY = 1.0  
     MAX_CART_INITIAL_POSITION = 1.0  
 
